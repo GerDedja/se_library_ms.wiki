@@ -1,1 +1,2 @@
-Welcome to Aris Shehu's wiki
+13/03/2018
+This week we discussed about the project topic and what we are going to do in general.Firstly we chose our team leader then we shared ideas with each other.After many discussions we decided to do a Library Management System.
