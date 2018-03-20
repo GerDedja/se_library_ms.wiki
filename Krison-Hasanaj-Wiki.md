@@ -1,0 +1,1 @@
+Welcome to Krison Hasanaj's wiki
