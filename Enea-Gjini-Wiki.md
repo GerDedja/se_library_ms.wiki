@@ -1,1 +1,2 @@
-Welcome to Enea Gjini's wiki
+We set up a meeting at 13/03/2018 at PC Lab with all the members to discuss about the project. Everyone shared their ideas and we voted to decide. After deciding the project theme (Library Management System) and our team leader (again by voting).
+Now we are in research phase, gathering as much information as we can through our connections till next meeting. 
