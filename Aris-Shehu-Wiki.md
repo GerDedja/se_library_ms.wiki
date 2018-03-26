@@ -1,2 +1,4 @@
-13/03/2018
+## 13/03/2018
 This week we discussed about the project topic and what we are going to do in general.Firstly we chose our team leader then we shared ideas with each other.After many discussions we decided to do a Library Management System.
+## 24/03/2018
+The assignment for this week was to make a detailed research for the project.What I did was taking information at the library of 'Biblioteka Publike Nr. 5' at Rr. Mine Peza. I gathered information about the system, how the registration of clients and books was done , the periods a person can keep a book and if they damaged it how did they operate.
