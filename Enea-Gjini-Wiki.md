@@ -4,3 +4,23 @@ Now we are in research phase, gathering as much information as we can through ou
 Week 2 :
 We set up a meeting on Saturday 24/03/2018 and the assignment for this week was to make a detailed research for our project.
 To do this I went to "Biblioteka publike Njesia nr.8 " which was the closest from my place. I asked about everything and took notes, about the system, how were the clients registered, how were the books registered, registration of taking a book, registration of bringing the book etc. Now we will join our notes/ideas and start writing some code lines to start the program.
+
+Week3:
+On this week my assignment was to make part 3 of the book of our software. Third part was all about the requirements of the software here are some:
+
+REQUIREMENTS	
+	FUNCTIONAL REQUIREMENTS,	NON-FUNCTIONAL REQUIREMENTS,	
+	User Interface Requirements,	
+	Usability	,
+	Performance	,
+	Manageability/Maintainability,	
+	System Interface/Integration,	
+	Security	,
+	Data Management	,
+	Standards Compliance,	
+	Portability	,
+	Other Non-Functional Requirements,	
+	DOMAIN REQUIREMENTS,	
+
+
+To do so I had to make some research online, took some notes and apply them to our idea. I had to make some sketches of the program but they won't be ready till next week. I listed all the requirements that I thought the software should have, depending on their priority, they are in a wide range from the essential ones to some details.
