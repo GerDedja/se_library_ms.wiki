@@ -2,3 +2,5 @@
 This week we discussed about the project topic and what we are going to do in general.Firstly we chose our team leader then we shared ideas with each other.After many discussions we decided to do a Library Management System.
 ## 24/03/2018
 The assignment for this week was to make a detailed research for the project.What I did was taking information at the library of 'Biblioteka Publike Nr. 5' at Rr. Mine Peza. I gathered information about the system, how the registration of clients and books was done , the periods a person can keep a book and if they damaged it how did they operate.
+## 29/03/2018
+My assignment for this week was to get general information about the UI. I searched in different websites and as always I wrote down  the necessary materials so I could share them to my group mates.After this I created an account at Lynda.com which is a great  online learning platform and found a Visual Basic course and started to learn from it because that is the program that we are going to deal with for our project.
