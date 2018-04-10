@@ -24,3 +24,7 @@ REQUIREMENTS
 
 
 To do so I had to make some research online, took some notes and apply them to our idea. I had to make some sketches of the program but they won't be ready till next week. I listed all the requirements that I thought the software should have, depending on their priority, they are in a wide range from the essential ones to some details.
+
+
+Week 4:
+This week my job was to create the sketches of the project. I did some work but this is not the ultimate version, so the sketches are not that beautiful.
