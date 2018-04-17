@@ -29,7 +29,8 @@ To do so I had to make some research online, took some notes and apply them to o
 ## Week 4:
 This week my job was to create the sketches of the project. I did some work but this is not the ultimate version, so the sketches are not that beautiful.
 
-## Week 5: This week my job was to create some user scenarios and reconsider the functional requirements of the program.
+## Week 5: 
+This week my job was to create some user scenarios and reconsider the functional requirements of the program.
 I tried to think as a user and also as an admin, what a user would do and what an admin should have rights on.
 Basically, users will search for books, get them, return them, if they are issued, books will be registered as issued.
 Admin should have full rights, admin can search users, books, update, delete users and books. 
