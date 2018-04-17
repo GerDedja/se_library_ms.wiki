@@ -1,11 +1,11 @@
 We set up a meeting at 13/03/2018 at PC Lab with all the members to discuss about the project. Everyone shared their ideas and we voted to decide. After deciding the project theme (Library Management System) and our team leader (again by voting).
 Now we are in research phase, gathering as much information as we can through our connections till next meeting. 
 
-Week 2 :
+## Week 2:
 We set up a meeting on Saturday 24/03/2018 and the assignment for this week was to make a detailed research for our project.
 To do this I went to "Biblioteka publike Njesia nr.8 " which was the closest from my place. I asked about everything and took notes, about the system, how were the clients registered, how were the books registered, registration of taking a book, registration of bringing the book etc. Now we will join our notes/ideas and start writing some code lines to start the program.
 
-Week3:
+## Week3:
 On this week my assignment was to make part 3 of the book of our software. Third part was all about the requirements of the software here are some:
 
 REQUIREMENTS	
@@ -26,5 +26,10 @@ REQUIREMENTS
 To do so I had to make some research online, took some notes and apply them to our idea. I had to make some sketches of the program but they won't be ready till next week. I listed all the requirements that I thought the software should have, depending on their priority, they are in a wide range from the essential ones to some details.
 
 
-Week 4:
+## Week 4:
 This week my job was to create the sketches of the project. I did some work but this is not the ultimate version, so the sketches are not that beautiful.
+
+## Week 5: This week my job was to create some user scenarios and reconsider the functional requirements of the program.
+I tried to think as a user and also as an admin, what a user would do and what an admin should have rights on.
+Basically, users will search for books, get them, return them, if they are issued, books will be registered as issued.
+Admin should have full rights, admin can search users, books, update, delete users and books. 
