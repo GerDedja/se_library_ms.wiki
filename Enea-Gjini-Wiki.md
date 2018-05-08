@@ -34,3 +34,6 @@ This week my job was to create some user scenarios and reconsider the functional
 I tried to think as a user and also as an admin, what a user would do and what an admin should have rights on.
 Basically, users will search for books, get them, return them, if they are issued, books will be registered as issued.
 Admin should have full rights, admin can search users, books, update, delete users and books. 
+
+## Week 6:
+This week my task was to start writing some code lines so that the project will start to take some shape. Of course helped by tutorials and forums. I started creating the first buttons like LOGIN, Logout, Create account, followed by the functions this buttons will have. Being cautions that username and password should not stay when you hit LOGOUT.
