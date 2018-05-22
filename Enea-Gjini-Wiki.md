@@ -41,3 +41,6 @@ This week my task was to start writing some code lines so that the project will 
 ## Week 7:
 This week my task was to create the ERD for our project and the Class Diagram. I found it a bit challenging since not everything in our project is clarified yet, also the programming part is in half way so I had to assume some things.
 To create the ERD I had to study the entities and attributes for each part and I ended up with two big tables (Members,Books) and some week entities (Transaction, Author, Supplier). For the Class Diagram I had to assume the names of the functions so they may not be identical when we program.
+
+## Week 8:
+This week my job was to add some more diagrams for more use cases like add a new book, search the book, update the book info etc. Also I continued with some programming in visual basic to complete the rest of the buttons in the main screen, like book search, book issue and logout.
