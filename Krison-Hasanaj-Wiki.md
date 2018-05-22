@@ -13,6 +13,6 @@ For my part ,I have organised all the use cases in three tables,divided by three
 For this week,i review once again all my work and improved every little mistake i had done and also added some more information to the tables i did on 16/4/2018.In addition,i drew some activity diagrams which will be part of creating the project.In order for this diagrams to be as precise as they should,i counseled them with my team members making sure they are correctly made.Also,i written down the properties that i planed to set or change during the design of the form.
 # Week7
 This week my task was to create diagrams referring to:Use Cases and Collaboration.Firstly,I thought it would be better if I sketch the diagrams and as I go applying them on computer I would add the things I find useful to create the most precise diagrams depending on my current knowledge,because I faced a little difficulties on the Collaboration diagrams.Secondly,I took care of the aesthetically part to make diagrams look clearer and understandable by dividing each and every one fragment of the diagrams in an individual part and also by adding a title to each part.
-#Week8
+# Week8
 Fixed the diagrams that the professor told us and also added some other diagrams for other specific actions.
 Continued with the coding of the software using Visual Studio and C#.Decided what our next forms would look like.I also updated the Use Case Diagram with the above functionalities.
