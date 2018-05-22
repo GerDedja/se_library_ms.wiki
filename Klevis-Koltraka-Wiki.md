@@ -34,4 +34,9 @@ Product/Service Description
 )
 2.5	Dependencies
 
+# 21/05/2018
+
+
+
+After the results that we get from professor and the advices that he gives us we used to fix  the diagrams and also added some other diagrams for other specific actions. Continued with the coding of the software using Visual Studio and C#.Decided what our next forms would look like. Also I  used that this week to look and search for a library logo to be as much  professionable. 
 
