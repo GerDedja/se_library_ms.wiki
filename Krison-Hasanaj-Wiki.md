@@ -1,4 +1,4 @@
-# 13/3/2018
+# # 13/3/2018
 
 This week we deciced to discuss about the project and what we are going to do in general . we shared ideas together.After many discussions we decided to do a library managment system . we choose the leader of the group also we spend almost 2hours in our first meeting also we put a date for the next meeting .
  # 24/3/2018
@@ -16,3 +16,5 @@ This week my task was to create diagrams referring to:Use Cases and Collaboratio
 # Week8
 Fixed the diagrams that the professor told us and also added some other diagrams for other specific actions.
 Continued with the coding of the software using Visual Studio and C#.Decided what our next forms would look like.I also updated the Use Case Diagram with the above functionalities.
+# Week9
+Reviewed the documentation together with the requirements and diagrams.Changed some little things that i saw reasonable to change on the documentation.Continued with the coding part.
