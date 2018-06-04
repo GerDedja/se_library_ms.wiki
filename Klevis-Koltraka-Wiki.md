@@ -40,3 +40,6 @@ Product/Service Description
 
 After the results that we get from professor and the advices that he gives us we used to fix  the diagrams and also added some other diagrams for other specific actions. Continued with the coding of the software using Visual Studio and C#.Decided what our next forms would look like. Also I  used that this week to look and search for a library logo to be as much  professionable. 
 
+# 03/06/2018
+
+After the conclusion we had I used to fix the use case diagram. Before starting we design how the document that we are going to submit how its going to look like.After that we had to made a Personal Submition report.
